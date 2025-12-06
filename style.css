@@ -1,0 +1,63 @@
+*{
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 20px;
+}
+
+body{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #a0a0a0;
+}
+
+.timer{
+  height: 350px;               
+  width: 700px;                
+  border-radius: 15px;
+  display: flex;
+  justify-content: flex-start;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 40px;
+}
+
+.timer_time{
+  background: aqua;
+  width: 85%;                 
+  box-shadow: 0 0 15px aqua;
+  border-radius: 10px;
+  margin-bottom: 40px;
+  padding: 25px;               
+  text-align: center;
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+.timer_btns{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 20px;                   
+}
+
+.btn{
+  height: 75px;                
+  width: 200px;                
+  box-shadow: 0 0 8px #757575;
+  border-radius: 12px;
+  transition: 0.4s;
+  border: 0;
+  cursor: pointer;
+  font-size: 20px;             /* Крупнее текст */
+}
+
+.btn:hover{
+  background: aquamarine;
+}
+
+.btn:active{
+  background: rgb(127, 155, 200);
+}
